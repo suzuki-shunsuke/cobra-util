@@ -16,7 +16,7 @@ import (
 	"io/fs"
 	"strings"
 
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 // Ext is the file extension of the documents. A document is named by its path in the
